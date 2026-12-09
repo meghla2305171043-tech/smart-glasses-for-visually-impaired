@@ -67,6 +67,3 @@ If upload fails with `avrdude: stk500_getsync()`, check the data cable, COM port
 - Ultrasonic readings can be affected by surface shape, angle, and environment.
 - The buzzer output in this code assumes an **active-HIGH buzzer module**. A passive buzzer or active-LOW module may need different control.
 - The device is a prototype and must not be relied on as the user's only navigation aid.
-
-## Team
-Developed as a four-member group project. Add your team members' names and contributions here.
